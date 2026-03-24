@@ -1,0 +1,21 @@
+name: DraftPvP
+version: '1.0.0'
+main: com.draftpvp.DraftPvP
+api-version: '1.21'
+description: High-speed infinite combat loop with drafting system
+authors: [DraftPvP]
+commands:
+  dpvp:
+    description: Main DraftPvP command
+    usage: /<command> <reload|stats|spectate|setspawn>
+    permission: draftpvp.use
+permissions:
+  draftpvp.use:
+    description: Basic DraftPvP access
+    default: true
+  draftpvp.admin:
+    description: Admin DraftPvP commands
+    default: op
+  draftpvp.stats:
+    description: View stats
+    default: true

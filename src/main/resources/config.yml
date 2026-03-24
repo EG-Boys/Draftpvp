@@ -1,0 +1,398 @@
+# ==========================================
+# Draft-PvP Configuration
+# ==========================================
+
+# --- General Settings ---
+general:
+  # Budget points per life
+  default-budget: 10
+  # Draft GUI time limit in seconds (0 = no limit)
+  draft-time-limit: 45
+  # Number of options shown per draft slot category
+  options-per-slot: 3
+  # Enable immediate respawn (no death screen)
+  immediate-respawn: true
+
+# --- Spawn / Teleport Settings ---
+spawn:
+  # World name for the PvP world
+  world: "world"
+  # Minimum distance from world spawn for random teleport
+  min-distance-from-spawn: 100
+  # Maximum distance from world spawn for random teleport
+  max-distance-from-spawn: 950
+  # Maximum attempts to find a safe location
+  max-safe-location-attempts: 50
+
+# --- Death / Loot Settings ---
+death:
+  # Number of vanilla items that drop on death (out of full inventory)
+  vanilla-drops: 4
+  # Number of drafted items that remain as loot (random pick)
+  drafted-item-drops: 1
+
+# --- Combat Logging ---
+combat:
+  # Combat tag duration in seconds
+  tag-duration: 10
+  # Kill player on combat log
+  kill-on-combat-log: true
+
+# --- Killstreak Settings ---
+killstreak:
+  # Kills needed for legendary slot
+  legendary-kills: 5
+  # Reset streak on death
+  reset-on-death: true
+  # Reset streak on disconnect
+  reset-on-disconnect: true
+
+# --- Illegal Items (cannot appear in drafts or be kept) ---
+illegal-items:
+  - BEDROCK
+  - BARRIER
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - COMMAND_BLOCK_MINECART
+  - STRUCTURE_BLOCK
+  - STRUCTURE_VOID
+  - JIGSAW
+  - SPAWNER
+  - BAT_SPAWN_EGG
+  - BLAZE_SPAWN_EGG
+  - CAT_SPAWN_EGG
+  - CAVE_SPIDER_SPAWN_EGG
+  - CHICKEN_SPAWN_EGG
+  - COD_SPAWN_EGG
+  - COW_SPAWN_EGG
+  - CREEPER_SPAWN_EGG
+  - DOLPHIN_SPAWN_EGG
+  - DONKEY_SPAWN_EGG
+  - DROWNED_SPAWN_EGG
+  - ELDER_GUARDIAN_SPAWN_EGG
+  - ENDERMAN_SPAWN_EGG
+  - ENDERMITE_SPAWN_EGG
+  - EVOKER_SPAWN_EGG
+  - FOX_SPAWN_EGG
+  - GHAST_SPAWN_EGG
+  - GUARDIAN_SPAWN_EGG
+  - HOGLIN_SPAWN_EGG
+  - HORSE_SPAWN_EGG
+  - HUSK_SPAWN_EGG
+  - LLAMA_SPAWN_EGG
+  - MAGMA_CUBE_SPAWN_EGG
+  - MOOSHROOM_SPAWN_EGG
+  - MULE_SPAWN_EGG
+  - OCELOT_SPAWN_EGG
+  - PANDA_SPAWN_EGG
+  - PARROT_SPAWN_EGG
+  - PHANTOM_SPAWN_EGG
+  - PIG_SPAWN_EGG
+  - PIGLIN_SPAWN_EGG
+  - PIGLIN_BRUTE_SPAWN_EGG
+  - PILLAGER_SPAWN_EGG
+  - POLAR_BEAR_SPAWN_EGG
+  - RABBIT_SPAWN_EGG
+  - RAVAGER_SPAWN_EGG
+  - SALMON_SPAWN_EGG
+  - SHEEP_SPAWN_EGG
+  - SHULKER_SPAWN_EGG
+  - SILVERFISH_SPAWN_EGG
+  - SKELETON_SPAWN_EGG
+  - SKELETON_HORSE_SPAWN_EGG
+  - SLIME_SPAWN_EGG
+  - SPIDER_SPAWN_EGG
+  - SQUID_SPAWN_EGG
+  - STRAY_SPAWN_EGG
+  - STRIDER_SPAWN_EGG
+  - TRADER_LLAMA_SPAWN_EGG
+  - TROPICAL_FISH_SPAWN_EGG
+  - TURTLE_SPAWN_EGG
+  - VEX_SPAWN_EGG
+  - VILLAGER_SPAWN_EGG
+  - VINDICATOR_SPAWN_EGG
+  - WANDERING_TRADER_SPAWN_EGG
+  - WITCH_SPAWN_EGG
+  - WITHER_SKELETON_SPAWN_EGG
+  - WOLF_SPAWN_EGG
+  - ZOGLIN_SPAWN_EGG
+  - ZOMBIE_SPAWN_EGG
+  - ZOMBIE_HORSE_SPAWN_EGG
+  - ZOMBIE_VILLAGER_SPAWN_EGG
+  - ZOMBIFIED_PIGLIN_SPAWN_EGG
+  - END_PORTAL_FRAME
+  - DEBUG_STICK
+  - KNOWLEDGE_BOOK
+  - BUNDLE
+
+# --- Item Pool ---
+# Each item has: material, cost, optional enchantments, optional name
+# Categories: melee, ranged, armor_helmet, armor_chestplate, armor_leggings, armor_boots, utility
+
+items:
+  melee:
+    wooden_sword:
+      material: WOODEN_SWORD
+      cost: 1
+    stone_sword:
+      material: STONE_SWORD
+      cost: 2
+    iron_sword:
+      material: IRON_SWORD
+      cost: 3
+    iron_axe:
+      material: IRON_AXE
+      cost: 3
+    diamond_sword:
+      material: DIAMOND_SWORD
+      cost: 4
+    diamond_axe:
+      material: DIAMOND_AXE
+      cost: 5
+    netherite_sword:
+      material: NETHERITE_SWORD
+      cost: 6
+    netherite_sword_sharp:
+      material: NETHERITE_SWORD
+      cost: 7
+      name: "&cBlade of Fury"
+      enchantments:
+        SHARPNESS: 3
+        FIRE_ASPECT: 1
+
+  ranged:
+    bow_basic:
+      material: BOW
+      cost: 2
+    arrows_16:
+      material: ARROW
+      cost: 1
+      amount: 16
+    arrows_32:
+      material: ARROW
+      cost: 2
+      amount: 32
+    crossbow:
+      material: CROSSBOW
+      cost: 3
+    bow_power:
+      material: BOW
+      cost: 4
+      name: "&bPower Bow"
+      enchantments:
+        POWER: 3
+    trident:
+      material: TRIDENT
+      cost: 5
+      enchantments:
+        LOYALTY: 3
+    bow_flame:
+      material: BOW
+      cost: 5
+      name: "&6Flame Bow"
+      enchantments:
+        POWER: 2
+        FLAME: 1
+        INFINITY: 1
+
+  armor_helmet:
+    leather_helmet:
+      material: LEATHER_HELMET
+      cost: 1
+    chainmail_helmet:
+      material: CHAINMAIL_HELMET
+      cost: 2
+    iron_helmet:
+      material: IRON_HELMET
+      cost: 3
+    diamond_helmet:
+      material: DIAMOND_HELMET
+      cost: 4
+    netherite_helmet:
+      material: NETHERITE_HELMET
+      cost: 6
+    diamond_helmet_prot:
+      material: DIAMOND_HELMET
+      cost: 5
+      name: "&9Warded Helm"
+      enchantments:
+        PROTECTION: 3
+
+  armor_chestplate:
+    leather_chestplate:
+      material: LEATHER_CHESTPLATE
+      cost: 1
+    chainmail_chestplate:
+      material: CHAINMAIL_CHESTPLATE
+      cost: 2
+    iron_chestplate:
+      material: IRON_CHESTPLATE
+      cost: 3
+    diamond_chestplate:
+      material: DIAMOND_CHESTPLATE
+      cost: 5
+    netherite_chestplate:
+      material: NETHERITE_CHESTPLATE
+      cost: 7
+    iron_chestplate_prot:
+      material: IRON_CHESTPLATE
+      cost: 4
+      name: "&9Reinforced Plate"
+      enchantments:
+        PROTECTION: 2
+
+  armor_leggings:
+    leather_leggings:
+      material: LEATHER_LEGGINGS
+      cost: 1
+    chainmail_leggings:
+      material: CHAINMAIL_LEGGINGS
+      cost: 2
+    iron_leggings:
+      material: IRON_LEGGINGS
+      cost: 3
+    diamond_leggings:
+      material: DIAMOND_LEGGINGS
+      cost: 4
+    netherite_leggings:
+      material: NETHERITE_LEGGINGS
+      cost: 6
+
+  armor_boots:
+    leather_boots:
+      material: LEATHER_BOOTS
+      cost: 1
+    chainmail_boots:
+      material: CHAINMAIL_BOOTS
+      cost: 2
+    iron_boots:
+      material: IRON_BOOTS
+      cost: 3
+    diamond_boots:
+      material: DIAMOND_BOOTS
+      cost: 4
+    netherite_boots:
+      material: NETHERITE_BOOTS
+      cost: 5
+    diamond_boots_prot:
+      material: DIAMOND_BOOTS
+      cost: 5
+      name: "&9Swift Treads"
+      enchantments:
+        PROTECTION: 2
+        FEATHER_FALLING: 3
+
+  utility:
+    steak_8:
+      material: COOKED_BEEF
+      cost: 1
+      amount: 8
+    golden_apple_1:
+      material: GOLDEN_APPLE
+      cost: 2
+      amount: 1
+    golden_apple_3:
+      material: GOLDEN_APPLE
+      cost: 4
+      amount: 3
+    ender_pearl_2:
+      material: ENDER_PEARL
+      cost: 2
+      amount: 2
+    ender_pearl_4:
+      material: ENDER_PEARL
+      cost: 3
+      amount: 4
+    cobweb_4:
+      material: COBWEB
+      cost: 1
+      amount: 4
+    cobweb_8:
+      material: COBWEB
+      cost: 2
+      amount: 8
+    shield:
+      material: SHIELD
+      cost: 2
+    totem:
+      material: TOTEM_OF_UNDYING
+      cost: 5
+    potion_healing:
+      material: SPLASH_POTION
+      cost: 2
+      amount: 1
+      potion-type: STRONG_HEALING
+      name: "&cHealing Splash"
+    potion_strength:
+      material: POTION
+      cost: 3
+      amount: 1
+      potion-type: STRONG_STRENGTH
+      name: "&4Strength Potion"
+    potion_speed:
+      material: POTION
+      cost: 2
+      amount: 1
+      potion-type: STRONG_SWIFTNESS
+      name: "&bSpeed Potion"
+    building_blocks:
+      material: OAK_PLANKS
+      cost: 1
+      amount: 32
+    lava_bucket:
+      material: LAVA_BUCKET
+      cost: 2
+    water_bucket:
+      material: WATER_BUCKET
+      cost: 1
+    tnt_2:
+      material: TNT
+      cost: 2
+      amount: 2
+    flint_and_steel:
+      material: FLINT_AND_STEEL
+      cost: 1
+
+  legendary:
+    netherite_sharp5:
+      material: NETHERITE_SWORD
+      cost: 0
+      name: "&c&lDEATHBRINGER"
+      enchantments:
+        SHARPNESS: 5
+        FIRE_ASPECT: 2
+        KNOCKBACK: 1
+    notch_apple:
+      material: ENCHANTED_GOLDEN_APPLE
+      cost: 0
+      amount: 1
+      name: "&6&lNotch Apple"
+    netherite_chest_max:
+      material: NETHERITE_CHESTPLATE
+      cost: 0
+      name: "&5&lTitanplate"
+      enchantments:
+        PROTECTION: 4
+        THORNS: 2
+    trident_max:
+      material: TRIDENT
+      cost: 0
+      name: "&b&lPoseidon's Wrath"
+      enchantments:
+        LOYALTY: 3
+        CHANNELING: 1
+        IMPALING: 5
+    bow_max:
+      material: BOW
+      cost: 0
+      name: "&e&lApollo's Bow"
+      enchantments:
+        POWER: 5
+        FLAME: 1
+        PUNCH: 2
+        INFINITY: 1
+    totem_legendary:
+      material: TOTEM_OF_UNDYING
+      cost: 0
+      name: "&a&lSecond Chance"
